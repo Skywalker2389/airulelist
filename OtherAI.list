@@ -16,14 +16,13 @@ DOMAIN-KEYWORD,muse
 DOMAIN-KEYWORD,meta
 DOMAIN,ai.google.dev
 DOMAIN,aistudio.google.com
-DOMAIN,api.githubcopilot.com
-DOMAIN,api.groq.com
-DOMAIN,api.together.xyz
+DOMAIN,generativelanguage.googleapis.com
 DOMAIN,bard.google.com
+DOMAIN,api.together.xyzDOMAIN,gemini.google.com
+DOMAIN,api.groq.com
 DOMAIN,console.groq.com
 DOMAIN,copilot-proxy.githubusercontent.com
-DOMAIN,gemini.google.com
-DOMAIN,generativelanguage.googleapis.com
+DOMAIN,api.githubcopilot.com
 DOMAIN,pplx-res.cloudinary.com
 DOMAIN,sydney.bing.com
 DOMAIN-SUFFIX,ai.azure.com
@@ -42,6 +41,8 @@ DOMAIN-SUFFIX,cursor.sh
 DOMAIN-SUFFIX,events.statsigapi.net
 DOMAIN-SUFFIX,featuregates.org
 DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,googleapis.com
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,aistudio.google.com
 DOMAIN-SUFFIX,ai.google.dev
