@@ -4,7 +4,7 @@
 |------|------|-------|---------|
 | list | App_Adblock_Final.list | 167533 | 2026-09-13 10:59:50 |
 | list | OtherAI.list | 64 | 2026-12-21 07:23:52 |
-| list | claude.list | 27 | 2026-09-13 11:44:30 |
+| list | claude.list | 59 | 2026-12-24 18:33:05 |
 | conf | shadowrocket-a-nomad.conf | - | 2026-02-23 21:31:09 |
 | list | tailscale.list | 2 | 2026-10-17 19:19:43 |
 | list | zdy.list | 38 | 2026-11-22 16:35:55 |
